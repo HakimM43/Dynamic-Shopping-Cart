@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+#product-container {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+#cart {
+    list-style-type: none;
+    padding: 0;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.cart-item span {
+    flex: 1;
+}
+
+.cart-item button {
+    margin-left: 10px;
+}
+
+@media (max-width: 600px) {
+    #product-container {
+        flex-direction: column;
+    }
+
+    #product-container input,
+    #product-container button {
+        width: 100%;
+    }
+}
